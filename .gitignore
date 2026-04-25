@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+# Security - sensitive files
+secret.key
+file_storage.json
+
+# Uploads folder - real user files
+uploads/
+
+# Encrypted files
+*.encrypted
+
+# Environment
+.env
+pyvenv.cfg
